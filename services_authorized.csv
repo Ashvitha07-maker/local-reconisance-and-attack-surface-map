@@ -1,0 +1,32 @@
+"IP","Hostname","Port","Protocol","Service","Product","Version"
+"192.0.2.1","lab-gw.vidyalab.example","22","tcp","ssh","Dropbear sshd","2022.83"
+"192.0.2.1","lab-gw.vidyalab.example","53","tcp","domain","dnsmasq","2.90"
+"192.0.2.1","lab-gw.vidyalab.example","80","tcp","http","lighttpd","1.4.73"
+"192.0.2.10","","80","tcp","http","Boa HTTPd","0.94.14rc21"
+"192.0.2.10","","554","tcp","rtsp",,
+"192.0.2.11","lab-mon01.vidyalab.example","22","tcp","ssh","OpenSSH","9.6p1 Ubuntu 3ubuntu13.5"
+"192.0.2.11","lab-mon01.vidyalab.example","3000","tcp","http","Grafana http",
+"192.0.2.11","lab-mon01.vidyalab.example","9090","tcp","http","Golang net/http server",
+"192.0.2.12","lab-print01.vidyalab.example","80","tcp","http",,
+"192.0.2.12","lab-print01.vidyalab.example","631","tcp","ipp","CUPS","2.4"
+"192.0.2.12","lab-print01.vidyalab.example","9100","tcp","jetdirect",,
+"192.0.2.14","lab-dev02.vidyalab.example","22","tcp","ssh","OpenSSH","7.4"
+"192.0.2.14","lab-dev02.vidyalab.example","111","tcp","rpcbind",,"2-4"
+"192.0.2.14","lab-dev02.vidyalab.example","2049","tcp","nfs_acl",,"3"
+"192.0.2.5","lab-web01.vidyalab.example","22","tcp","ssh","OpenSSH","9.6p1 Ubuntu 3ubuntu13.5"
+"192.0.2.5","lab-web01.vidyalab.example","80","tcp","http","nginx","1.24.0"
+"192.0.2.5","lab-web01.vidyalab.example","443","tcp","https","nginx","1.24.0"
+"192.0.2.5","lab-web01.vidyalab.example","8080","tcp","http","Apache Tomcat","9.0.31"
+"192.0.2.6","lab-db01.vidyalab.example","22","tcp","ssh","OpenSSH","9.6p1 Ubuntu 3ubuntu13.5"
+"192.0.2.6","lab-db01.vidyalab.example","3306","tcp","mysql","MySQL","8.0.36-0ubuntu0.24.04.1"
+"192.0.2.6","lab-db01.vidyalab.example","6379","tcp","redis","Redis key-value store","7.2.4"
+"192.0.2.7","lab-files01.vidyalab.example","21","tcp","ftp","vsftpd","3.0.5"
+"192.0.2.7","lab-files01.vidyalab.example","22","tcp","ssh","OpenSSH","8.9p1 Ubuntu 3ubuntu0.10"
+"192.0.2.7","lab-files01.vidyalab.example","139","tcp","netbios-ssn","Samba smbd","4.6.2"
+"192.0.2.7","lab-files01.vidyalab.example","445","tcp","netbios-ssn","Samba smbd","4.6.2"
+"192.0.2.8","lab-ci01.vidyalab.example","22","tcp","ssh","OpenSSH","8.9p1 Ubuntu 3ubuntu0.10"
+"192.0.2.8","lab-ci01.vidyalab.example","8080","tcp","http","Jetty","10.0.13"
+"192.0.2.9","lab-win01.vidyalab.example","135","tcp","msrpc","Microsoft Windows RPC",
+"192.0.2.9","lab-win01.vidyalab.example","139","tcp","netbios-ssn","Microsoft Windows netbios-ssn",
+"192.0.2.9","lab-win01.vidyalab.example","445","tcp","microsoft-ds",,
+"192.0.2.9","lab-win01.vidyalab.example","3389","tcp","ms-wbt-server","Microsoft Terminal Services",
